@@ -9,4 +9,4 @@ O Seyfert é uma aplicação que busca melhorar o processo de agendamento de con
 
 # Documentação e informações do projeto
 * Especificação de requisitos de Software
-* Arquitetura de software (https://github.com/ES2-UFPI/Seyfert/wiki/Arquitetura-de-Software)
+* [Arquitetura de software](https://github.com/ES2-UFPI/Seyfert/wiki/Arquitetura-de-Software)
