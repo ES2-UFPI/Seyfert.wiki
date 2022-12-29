@@ -6,3 +6,6 @@ O Seyfert é uma aplicação que busca melhorar o processo de agendamento de con
 * FELIPE SANTIAGO GAMA - [felipes4ntiago](https://github.com/felipes4ntiago)
 * PEDRO HENRYQUE NERY DE OLIVEIRA - [Pedro-H-Nery](https://github.com/Pedro-H-Nery)
 * JOAO GABRIEL FERNANDES BRANDAO - [jgbrands](https://github.com/jgbrands)
+
+# Documentação
+* Especificação de requisitos de Software: Seyfert_v1
