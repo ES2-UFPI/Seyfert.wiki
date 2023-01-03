@@ -17,11 +17,13 @@ OBS: A camada de dados mencionada não tem um detalhamento mais específico por 
 A comunicação entre os módulos deve ser de acordo com o padrão normalmente utilizado, ou seja, a comunicação deve acontecer apenas entre camadas adjacentes (camada n com as camadas n-1 e n+1). Qualquer outra comunicação entre módulos fora desse padrão deve ser evitada, devido aos riscos que essa quebra do padrão representa para o desenvolvimento da aplicação.
 
 # Detalhamento dos módulos
-## Camada Presentation
+## Camada de Apresentação (Presentation)
 
 ![Detalhamento da Camada de Apresentação](https://user-images.githubusercontent.com/88343716/210439083-6d068c6d-b8a0-4a67-8150-71201948084b.png)
 
 A camada de apresentação é subdividida em seis módulos: Base, Paciente, Médico, Auditor, Chat e Consulta. Esses módulos estão contidos na visualização principal, formando o básico necessário para a interação do usuário com o sistema.
+
+### Módulos da Camada de Apresentação
 
 O módulo Base é subdividido em três partes: navegação, filtragem e busca.
 
@@ -35,6 +37,53 @@ O módulo Chat é subdividido em duas partes: contatos e conversas.
 
 O módulo Consulta é subdividido em quatro partes: solicitação, proposta, cadastro de consulta e pagamento.
 
+## Camada de Serviço (Controller)
+
+![Detalhamento da Camada de Serviço](https://user-images.githubusercontent.com/88343716/210439400-dc82eabd-a356-43d1-84af-231f2e93de19.png)
+
+### Módulos da camada de Serviço
+
+Premissa: No modelo adotado em camadas, além do backend seguir o padrão de API Rest, os módulos da camada de controller executam basicamente os mesmos comportamentos para diferentes services aos que se relacionam. Em síntese, cada módulo dessa camada de controller disponibiliza endpoints que fazem sentido ao domínio de cada entidade, e respondem semanticamente aos métodos HTTP.
+
+Partindo da premissa evidenciada acima, pegamos dois exemplos de módulos dessa camada:
+
+**Módulo MEDICO:** terá suas aplicações básicas de criação, listagem, atualização e um endpoint para auditoria, validação manual de informações, ou seja, um endpoint para validação do cadastro médico. Porém, no domínio do médico não faz sentido, pelo menos não em princípio, um endpoint dessa camada para excluir um médico. 
+
+**Módulo PROPOSTA:** por sua vez, além dos métodos de criação, listagem, atualização, faz sentido ter um endpoint que permita excluir um proposta feita sem muitos prejuízos para a aplicação.
+
+## Camada de Lógica (Service)
+
+![Detalhamento da Camada de Negócio](https://user-images.githubusercontent.com/88343716/210439962-159096ab-bb12-4278-81dd-c557fc5de2e4.png)
+
+### Módulos da camada de Lógica
+
+A camada de service, nomeada pelo padrão, é a camada responsável parte lógica/negócio da aplicação. Ou seja, nessa camada estão todos o módulos que correspondem aos services de cada modelo/entidade da aplicação, fazendo manipulações de acordo com a regra de negócio estabelecida.
+
+Partindo disso, podemos pegar como exemplo dois módulos dessa camada:
+
+**Módulo PAGAMENTO:** que tem como responsabilidade funcionalidades relacionadas com a parte de pagamento da aplicação, responsável por “ligar” a plataforma e os meios de pagamento necessários. Tais responsabilidades podem não ter uma um controller especifico que chame, ou seja, a camada de lógica tem comportamentos que seguem a regra de negócio da aplicação e não apenas chamados de camadas superiores.
+
+## Camada de Domínio (Domain)
+
+![Detalhamento da Camada de Domain](https://user-images.githubusercontent.com/88343716/210440109-1ab73331-e181-4080-a103-aef0ef6d8669.png)
+
+### Módulos da camada de Domínio
+
+Essa camada é a responsável por agrupar todos os modelos/entidades da aplicação, garantindo sua ligação semântica de sentido, além de englobar a camada de persistência, oferecendo para camada superior, no caso a service, mecanismos para persistência e recuperação de dados relacionados aos modelos/entidades do domínio da aplicação.
+
 # Diagrama de implantação
 
+![Diagrama de Implantação do Sistema](https://user-images.githubusercontent.com/88343716/210440199-7392330e-6549-4abe-aa62-42eeb349f334.png)
+
+## Detalhamento da Implantação
+
+A implantação possui três componentes diferentes, o dispositivo cliente, o servidor de aplicação e o servidor de banco de dados.
+
+O dispositivo cliente possui a camada de apresentação (presentation) e será responsável por executar o front-end e permitir a interação do usuário com a plataforma, ele irá se comunicar diretamente com o servidor de aplicação.
+
+O servidor de aplicação possui as camadas de serviço (controller), lógica (service) e domínio (domain), ele é responsável por manter a lógica e as regras de negócio. E se comunica tanto com a camada de banco de dados quanto com os dispositivo  de clientes, seja ela mobile, web ou qualquer outra que tenha acesso da API do servidor de aplicação.
+
+O servidor de banco de dados da aplicação irá garantir a persistência de dados, permitindo que esses dados possam ser lidos, alterados, removidos e adicionados, ele se comunica apenas com o servidor de aplicação, atendendo às requisições que são feitas ao banco de dados.
+
 # Definição Tecnológica
+
