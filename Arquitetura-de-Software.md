@@ -87,3 +87,8 @@ O servidor de banco de dados da aplicação irá garantir a persistência de dad
 
 # Definição Tecnológica
 
+| ÁREA DE IMPLANTAÇÃO  | TECNOLOGIA | LINGUAGEM |
+| ------------- | ------------- | ------------- |
+| Cliente | NextJS | JavaScript |
+| Aplicação - API | Spring Boot | Java |
+| Base de Dados | MySQL | SQL |
