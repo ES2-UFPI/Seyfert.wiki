@@ -104,3 +104,18 @@ O seguintes padrões serão adotados:
 | Cliente | NextJS | JavaScript |
 | Aplicação - API | Spring Boot | Java |
 | Base de Dados | MySQL | SQL |
+
+## Ferramentas que podem ser utilizadas:
+
+**VSCode**, **Eclipse** ou **Intellij** como IDE de desenvolvimento.
+
+**Insomnia** ou **Postman** para testes de endpoints com requisição HTTP.
+
+**PHPMyAdmin**, **MySQLWorkBench** ou **DBeaver** para visualização do banco de dados.
+
+## Serviços que podem ser utilizados:
+
+**Heroku**: para implantação da aplicação de API
+
+**Vercel**: para implantação da aplicação  front-end WEB
+
