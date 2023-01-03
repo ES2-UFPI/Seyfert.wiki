@@ -85,7 +85,7 @@ O servidor de aplicação possui as camadas de serviço (controller), lógica (s
 
 O servidor de banco de dados da aplicação irá garantir a persistência de dados, permitindo que esses dados possam ser lidos, alterados, removidos e adicionados, ele se comunica apenas com o servidor de aplicação, atendendo às requisições que são feitas ao banco de dados.
 
-# Padrões de Projeto Utilizados
+# Padrões de Projeto
 
 Para a criação da plataforma foi pensando o seguintes padrões de projeto, de acordo com a finalidade de cada padrão e a necessidade previamente identificada para o desenvolvimento.
 
