@@ -17,6 +17,23 @@ OBS: A camada de dados mencionada não tem um detalhamento mais específico por 
 A comunicação entre os módulos deve ser de acordo com o padrão normalmente utilizado, ou seja, a comunicação deve acontecer apenas entre camadas adjacentes (camada n com as camadas n-1 e n+1). Qualquer outra comunicação entre módulos fora desse padrão deve ser evitada, devido aos riscos que essa quebra do padrão representa para o desenvolvimento da aplicação.
 
 # Detalhamento dos módulos
+## Camada Presentation
+
+![Detalhamento da Camada de Apresentação](https://user-images.githubusercontent.com/88343716/210439083-6d068c6d-b8a0-4a67-8150-71201948084b.png)
+
+A camada de apresentação é subdividida em seis módulos: Base, Paciente, Médico, Auditor, Chat e Consulta. Esses módulos estão contidos na visualização principal, formando o básico necessário para a interação do usuário com o sistema.
+
+O módulo Base é subdividido em três partes: navegação, filtragem e busca.
+
+O módulo Paciente é subdividido em três partes: informações, solicitações e configurações de perfil.
+
+O módulo Médico é subdividido em quatro partes: faturamento, informações, solicitações e configurações de perfil.
+
+O módulo Auditor é subdividido em duas partes: auditoria médica e informações.
+
+O módulo Chat é subdividido em duas partes: contatos e conversas.
+
+O módulo Consulta é subdividido em quatro partes: solicitação, proposta, cadastro de consulta e pagamento.
 
 # Diagrama de implantação
 
