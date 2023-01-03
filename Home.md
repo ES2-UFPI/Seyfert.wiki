@@ -8,5 +8,5 @@ O Seyfert é uma aplicação que busca melhorar o processo de agendamento de con
 * João Gabriel Fernandes Brandão - [jgbrands](https://github.com/jgbrands)
 
 # Documentação e informações do projeto
-* Especificação de requisitos de Software
+* [Especificação de requisitos de Software](https://docs.google.com/document/d/1AegCChC3vsdIjeAem2pum6DOjEqwosgEhwoqH8kjuEM/edit?usp=sharing)
 * [Arquitetura de software](https://github.com/ES2-UFPI/Seyfert/wiki/Arquitetura-de-Software)
