@@ -1,7 +1,7 @@
 * [Home](https://github.com/ES2-UFPI/Seyfert/wiki)
 * * [Equipe](https://github.com/ES2-UFPI/Seyfert/wiki#equipe)
 * * [Documentação e informações do projeto](https://github.com/ES2-UFPI/Seyfert/wiki#documenta%C3%A7%C3%A3o-e-informa%C3%A7%C3%B5es-do-projeto)
-[Arquitetura de Software](https://github.com/ES2-UFPI/Seyfert/wiki/Arquitetura-de-Software)
+* [Arquitetura de Software](https://github.com/ES2-UFPI/Seyfert/wiki/Arquitetura-de-Software)
 [Visão Geral](https://github.com/ES2-UFPI/Seyfert/wiki/Arquitetura-de-Software#vis%C3%A3o-geral)
 [Detalhamento dos módulos](https://github.com/ES2-UFPI/Seyfert/wiki/Arquitetura-de-Software#detalhamento-dos-m%C3%B3dulos)
 [Camada de Apresentação (Presentation)](https://github.com/ES2-UFPI/Seyfert/wiki/Arquitetura-de-Software#camada-de-apresenta%C3%A7%C3%A3o-presentation)
