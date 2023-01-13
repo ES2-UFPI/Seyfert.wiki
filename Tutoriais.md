@@ -1,67 +1,69 @@
 # Criando o Projeto Spring
+![image](https://user-images.githubusercontent.com/88343716/212412406-3ec99bbd-621d-421f-a16a-ad91323c5048.png)
+
 Entrar no site do spring initializr para a criação do projeto
 
 - **groupId**: o ID do grupo que desenvolveu o projeto. Por convenção, o valor desse campo é o domínio da instituição invertido. Exemplos: **com.andgomes**, **br.com.suaempresa**.
 - **artifactId**: o ID do projeto. Exemplos: **simple-project**, **my-java-project**.
 - **version**: a versão atual do projeto. Exemplos: **1.0-SNAPSHOT**(significa “versão 1.0 em desenvolvimento”), **2.4.2**.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/5a803109-a8de-46f8-b95e-e6c34f10c075/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212412424-b24f44b5-2f2b-43ca-be55-6ed0e71bd2de.png)
 
 Vamos escolher as informações do projeto, gerenciador de dependência, o Maven e usando Java 
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1b364689-682b-43ac-af2a-9b9a09351bfe/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212412442-7af92842-c346-407f-b973-ba342887c140.png)
 
 Escolhe as dependências do projeto. Explicar sobre cada dependência 
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/81330cb6-13cf-48cf-9f53-63a5f58c1091/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212412628-05a4e6ac-655c-4e10-99f2-db3dd69ff03b.png)
 
 Clica em Generate
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/28042766-8ba8-4126-ab6a-30a599dfc8d5/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212412597-37828042-8df6-4d94-ac94-6f59050e9baf.png)
 
 Com o arquivo baixado você
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e76d8299-21db-46cc-9d9f-615c631cc82c/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212412562-c0702b55-ff45-4ce9-a958-3dbef0cad315.png)
 
 Extrair o arquivo, na pasta de sua preferência, eu escolhi  C:\tutoriais
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/cfbce3d4-0d41-473b-8548-0af7ef176ac9/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212412649-7e24efe8-54da-49cf-a7ca-e90609a390d8.png)
 
 Esse é o projeto aberto no vscode, com sua estrutura de páginas 
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/d48092e5-316b-48bc-a891-4c202d23e63a/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212412668-cc27720a-a57c-4ccd-8c18-5ac519b90a96.png)
 
 Esse é o arquivo principal da aplicação 
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7c76b512-c4bf-49d1-898b-fdb3b0b3ca18/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212412687-2067e592-16da-43a9-8a5c-e926b1f14922.png)
 
 Esse é um dos arquivos de configuração. É o arquivo que é carregado automaticamente quando chamamos o comando `spring-boot:run`no terminal que vamos testar logo, logo.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/878a6d13-148d-45f8-8698-598feb8d383d/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212412709-9e9720a5-e0bf-4ca9-bf29-4939f9e2fb24.png)
 
 Colocando as informações do h2 database
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/16ae9f1c-556f-4fe0-a65c-fae823699028/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212412732-7c909ff2-a87f-438c-b594-63981433a457.png)
 
 Abre o terminal na raiz do projeto e executa o comando `mvn spring-boot:run`
 
 Certifique-se que o maven está realmente instalado em sua máquina
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/216db15f-bc7b-4835-bc0e-5157af5e0915/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212412799-e5dfcf84-1f00-4014-993e-4eb9a2df6fa1.png)
 
 Servidor startado podemos acessar [[localhost](http://localhost/)](http://localhost) na porta que definimos.
 
 o caminho fica mais ou menos assim [`http://localhost:8080/h2-console`](http://localhost:8080/h2-console)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4e4963eb-3c73-4837-ad43-1c4d1d8bfd5e/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212412983-de093515-fa6b-402b-b187-fe9e7bc63532.png)
 
 Acessando o navegador temos a seguinte tela
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/81c99b8b-897c-4add-9aa0-8767cc4a777c/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212413016-221118d6-ae5e-4f97-9193-1548002eebe2.png)
 
 Vamos colocar o nome do banco que definimos como `db-exemplo01`
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b33daee7-fb3b-4e29-aa10-55052e1573e5/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212413043-f526756a-1b09-45d7-b006-42a8153af096.png)
 
 Ao acessar temos essa tela aqui 
 
@@ -69,113 +71,113 @@ Iniciando o desenvolvimento do projeto
 
 Começamos limpando as pastas e criando as nossas
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/d494e18c-14fa-49cc-b055-b33553b4344e/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212413071-39f2ac87-0dd2-4f86-86fb-4036218d56e7.png)
 
 Criamos então um pacote dentro de domain para guardar os nosso modelos 
 
 e em seguida criamos a classe Aluno com os seguintes atributos.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/8f4d3c4a-e4f4-434c-9bbb-b41c337357c8/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212413114-6f48a8b9-6b32-499f-8d28-314448356181.png)
 
 Se rodarmos o projeto novamente e atualizarmos a pagina podemos ver que a classe aluno foi persistida 
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9dd2e215-6c4d-4929-81c4-4c082dbe76ae/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212413156-c5f70217-e4ae-4caa-b3e7-368c1f790e48.png)
 
 Agora criamos nossa classe de repository a classe seguindo o nome do pacote AlunoRepository
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7708cb72-1027-4a32-9efb-04846c613d01/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212413214-24bc6198-cc75-4fba-87e4-6f613c25612e.png)
 
 Agora criamos o pacote form e criamos o AlunoForm
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7962af17-92b0-4381-92cb-c3e848e0b251/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212413267-0deded74-b534-43bd-888e-8c630155da04.png)
 
 Agora criamos nosso AlunoService
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c5cbc7b2-2242-40f5-b642-a12c568fa199/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212413298-d8d10a59-6213-402f-ac6f-62649a48291b.png)
 
 Agora vamos criar nosso controller que irá salvar nosso Aluno
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4387ab27-f8e5-4b3a-9438-e35c1bfe1953/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212413404-d873168d-2684-4ba0-90d7-c6e240d05f0a.png)
 
 Com o servidor startado
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0ab18aaf-b7ef-4f17-b906-6a143ad905b1/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212413418-ff7ee602-0de8-406b-9de7-fbccb7be206d.png)
 
 Se olharmos o banco estamos sem registro
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b9bffde0-8ac2-43bb-9086-106009dbd290/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212413435-0ee9e6e0-2de1-4d96-80c2-ed7e6a94483e.png)
 
 Vamos fazer um teste pelo Insomnia, clicando em Send
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e2a38f96-010b-41c2-ab86-c384876db58d/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212413451-59095940-60db-4362-a6e9-0bb9a6bf687b.png)
 
 Ao clica em send esperamos cadastrar um Aluno na API
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/593907ff-5fef-4619-8ef4-87c709c66748/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212413470-062163bd-84bd-4b5a-9a17-6a466c6aab40.png)
 
 A resposta que tivemos foi de sucesso ao criar o Aluno na base de dados
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ce53d266-7414-463b-8ca4-5d9cc0f538fe/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212413486-6e3c70ab-323f-48d8-aab8-8febad2fc190.png)
 
 Se olharmos no banco temos um registro salvo
 
 Agora vamos criar um endpoint para listar os Alunos por nome
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1d4926c7-f97e-4bfa-b1ee-8469af33c4c6/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212413502-86c08c62-835c-4e8a-8243-f109895db906.png)
 
 Criamos no repository um método atráves de query méthods que busca na entidade Aluno, através do atributo nome o que conter o nome passado ignorando letra maiúsculas e minúsculas.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/19bfed76-d532-46ce-bdcf-d1d8b40d83a4/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212413523-69f5d94e-4cdb-49ad-959b-e29672e90b60.png)
 
 Criamos o método no service 
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1cb836fb-6e5a-490a-b5d6-7fecd276e8fe/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212413544-b19f592f-e749-46b9-885f-9e65e3bc42c4.png)
 
 Criamos o método no controller para receber os parâmetros da requisição na qual o nome passado vem pelo parâmetro query da aplicação. @PageableDefault define um objeto de paginação de resultados com valores default para paginação de resultados
 
 Se olharmos a base de dados temos 4 registros de Alunos
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/bdcae3f9-b3e9-43d1-b1cc-6e469291eed3/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212413571-c7e06405-de20-4846-b036-39f980cefa23.png)
 
 Fazendo uma busca e passarmos Math conseguimos o Aluno Matheus Webber
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6d950e05-cd75-4a7b-b17d-717a4962a607/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212413596-83a29b93-28c7-4d0d-97c4-c01132f7a69d.png)
 
 Agora vamos buscar por mat 
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/00a1b2e8-4f1c-49f1-8501-f8419ccddb82/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212413626-75a2f3f1-b1d6-424f-896d-795bcaae3d9c.png)
 
 Vamos agora atualizar o Aluno
 
 Vamos criar o método no service de Aluno
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/bbbbc4bb-6095-4c20-ac09-31de10e27688/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212413665-94cf8142-fb11-4885-8510-7e6b9f94e728.png)
 
 Recebe dois parâmetros um form e o id do aluno.
 
 Atualizo o objeto e e save e liberar, ou seja, a entidade que cuida de todo o ciclo de vida da entidades vai atualizar e vai liberar a entidade, a partir desse momento a entidade não é mais gerenciada pelo manager
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0735405d-eb60-401c-aaf7-106ddf20fdf0/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212413691-a688e52d-d023-41a6-a84b-5210c5481ab4.png)
 
 Método no controller fica dessa forma, esperando um form pelo Body da requisição e um id passado pelo path variable 
 
 Testando o endpoint
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/75598f85-9e3f-4211-bc29-f3baf40eee50/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212413734-bb3e8b40-831a-4563-aa9f-9493a388f6b1.png)
 
 Vamos mudar o nome do Mateus Felipe para Felipe Santiago
 
 Se fizermos o Send temos a seguinte resposta
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/286e5630-6e71-428f-b678-baf54f1d3723/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212413758-0bac1e83-11d7-45a2-9e3b-dc9bba87c99e.png)
 
 Se buscarmos agora por Mat novamente, temos apenas 1 Matheus
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1d65151a-9a2c-4402-bba2-972ca30e2dc3/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212413790-8ff9006c-920f-4d7b-a544-cd425c066feb.png)
 
 Se buscarmos agora por Felipe temos apenas 1 Felipe agora
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/480fcc89-f987-434b-b8d1-7e36c4a44e59/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212413837-5d7bebe1-5be2-41e5-a351-0212bbb780f0.png)
 
 # Instalando o MySql
 
