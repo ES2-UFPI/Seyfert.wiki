@@ -164,23 +164,23 @@ Clica em Execute
 
 Finish
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b9a90a5e-50c3-4308-b5f8-cf3cfd04f31e/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212475089-173e23d1-6ce6-4131-8ee9-904e49887d59.png)
 
 Depois Next
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b9a90a5e-50c3-4308-b5f8-cf3cfd04f31e/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212475099-6539e626-b894-4eb4-9ce1-ec9e7d220bdc.png)
 
 E finalmente, Finish.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b9a90a5e-50c3-4308-b5f8-cf3cfd04f31e/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212475129-a11a029d-0698-43bf-b5ec-e3d4bbd73860.png)
 
  Duplo click em Local instance
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/59a020c2-88f6-43c3-93ac-186ba57aa31a/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212475193-7c9c96d0-8e00-46a7-b29b-8985a38dfeb0.png)
 
 Adiciona senha que você escolheu e clica em ok
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/342159e5-c8c3-4793-8922-855bbcda831f/Untitled.png)
+![image](https://user-images.githubusercontent.com/88343716/212475217-3fb69c9b-6de6-4737-9072-f1236b5514c7.png)
 
 Basta rodar o código do seu Hello World em MySQL para dar sorte
 
