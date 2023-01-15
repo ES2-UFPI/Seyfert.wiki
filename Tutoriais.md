@@ -1,5 +1,6 @@
 # Vídeos
 Tutoriais em vídeo disponíveis:
+- Tutorial MySql - https://youtu.be/gfwyP4pa8uk
 
 # Páginas
 - [Instalando o MySql](https://github.com/ES2-UFPI/Seyfert/wiki/Instalando-o-MySql)
