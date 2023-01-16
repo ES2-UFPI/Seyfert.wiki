@@ -2,6 +2,7 @@
 Tutoriais em vídeo disponíveis:
 - Tutorial MySql - https://youtu.be/gfwyP4pa8uk (Matheus Luís Webber)
 - Tutorial Maven - https://youtu.be/H1826soVR1g (Felipe Santiago Gama)
+- Tutorial React - https://youtu.be/TScQ-8cYcGI (Pedro Henryque Nery de Oliveira)
 
 # Páginas
 - [Instalando o MySql](https://github.com/ES2-UFPI/Seyfert/wiki/Instalando-o-MySql)
