@@ -2,4 +2,6 @@
 * [Documentação e informações do projeto](https://github.com/ES2-UFPI/Seyfert/wiki#documenta%C3%A7%C3%A3o-e-informa%C3%A7%C3%B5es-do-projeto)
   * [Especificação de requisitos de Software](https://docs.google.com/document/d/1AegCChC3vsdIjeAem2pum6DOjEqwosgEhwoqH8kjuEM/edit?usp=sharing)
   * [Arquitetura de Software](https://github.com/ES2-UFPI/Seyfert/wiki/Arquitetura-de-Software)
+  * [Product Backlog](https://docs.google.com/spreadsheets/d/1Xfrq4K7pfh3SXJGwud_kLmomyb29r_g9OYi7uTxrtYQ)
+  * [Planejamento das iterações](https://github.com/ES2-UFPI/Seyfert/wiki/Planejamento-das-itera%C3%A7%C3%B5es)
 * [Tutoriais](https://github.com/ES2-UFPI/Seyfert/wiki/Tutoriais)
