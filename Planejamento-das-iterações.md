@@ -29,11 +29,11 @@
 ## Papéis
 | Papel | Nome |
 |:---|:---|
-| Desenvolvedor e Avaliador |[Felipe Santiago](https://github.com/carlosdac)|
-| Desenvolvedor e Avaliador |[Járdesson Ribeiro](https://github.com/carlosdac)|
-| Desenvolvedor e Avaliador |[João Gabriel](https://github.com/carlosdac)|
-| Desenvolvedor e Avaliador |[Matheus Webber](https://github.com/DanielDantasL)|
-| Desenvolvedor e Avaliador |[Pedro Henryque](https://github.com/EstevamAmorim)|
+| Desenvolvedor e Avaliador |[Felipe Santiago](https://github.com/felipes4ntiago)|
+| Desenvolvedor e Avaliador |[Járdesson Ribeiro](https://github.com/jardessonribeiroTI)|
+| Desenvolvedor e Avaliador |[João Gabriel](https://github.com/jgbrands)|
+| Desenvolvedor e Avaliador |[Matheus Webber](https://github.com/Mathwebb)|
+| Desenvolvedor e Avaliador |[Pedro Henryque](https://github.com/Pedro-H-Nery)|
 
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
