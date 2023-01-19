@@ -18,7 +18,7 @@
 | Data de Término| 03/02/2023 |
 | Total de Pontos | 25 |
 | Duração | 11 dias |
-| Líder | [Jardesson Ribeiro](https://github.com/jardessonribeiroTI) |
+| Líder | [Járdesson Ribeiro](https://github.com/jardessonribeiroTI) |
 
 ## Papéis
 | Papel | Nome |
