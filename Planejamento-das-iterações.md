@@ -16,7 +16,7 @@
 |:--- |:--- |
 | Data de Início | 23/01/2023|
 | Data de Término| 01/02/2023 |
-| Total de Pontos | ? |
+| Total de Pontos | 25 |
 | Duração | 10 dias |
 | Líder | [Jardesson Ribeiro](https://github.com/jardessonribeiroTI) |
 
@@ -32,7 +32,7 @@
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-|PB-3-1|Sistema de solicitações - Tela de Cadastro de solicitações|...|1|A definir|<ul><li>[ ] </li></ul>|
+|PB-3-1|Sistema de solicitações - Tela de Cadastro de solicitações|[#4](https://github.com/ES2-UFPI/Seyfert/issues/4)|1|A definir|<ul><li>[ ] </li></ul>|
 |PB-3-1|Sistema de solicitações - Criar endpoint para cadastro de solicitações|...|1|A definir|<ul><li>[ ] </li></ul>|
 |PB-3-2|Sistema de solicitações - Tela de Listagem de solicitação|...|4|A definir|<ul><li>[ ] </li></ul>|
 |PB-3-2|Sistema de solicitações - Criar endpoint para listagem de solicitação|...|2|A definir|<ul><li>[ ] </li></ul>|
