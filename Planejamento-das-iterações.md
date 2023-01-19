@@ -32,11 +32,24 @@
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-|...|...|...|...|...|...|
+|PB-3-1-1|Sistema de solicitações - Tela de Cadastro de solicitações|...|?|A definir|<ul><li>[x] </li></ul>|
+|PB-3-1-2|Sistema de solicitações - Criar endpoint para Cadastro de solicitações|...|?|A definir|<ul><li>[x] </li></ul>|
+|PB-3-2-1|Sistema de solicitações - Tela de Listagem de solicitação|...|?|A definir|<ul><li>[x] </li></ul>|
+|PB-3-2-2|Sistema de solicitações - Criar endpoint para Listagem de solicitação|...|?|A definir|<ul><li>[x] </li></ul>|
+|PB-3-3-1|Sistema de solicitações - Criar endpoint para Remoção de solicitação|...|?|A definir|<ul><li>[x] </li></ul>|
+|PB-3-4-1|Sistema de solicitações - Tela de Ver consulta|...|?|A definir|<ul><li>[x] </li></ul>|
+|PB-3-4-2|Sistema de solicitações - Criar endpoint para Ver consulta|...|?|A definir|<ul><li>[x] </li></ul>|
+|PB-4-1-1|Sistema de propostas de consulta - Tela de Cadastro de proposta de consulta|...|?|A definir|<ul><li>[x] </li></ul>|
+|PB-4-1-2|Sistema de propostas de consulta - Criar endpoint para Cadastro de proposta de consulta|...|?|A definir|<ul><li>[x] </li></ul>|
+|PB-4-2-1|Sistema de propostas de consulta - Tela de Listar propostas de solicitações|...|?|A definir|<ul><li>[x] </li></ul>|
+|PB-4-2-2|Sistema de propostas de consulta - Criar endpoint para Listar propostas de solicitações|...|?|A definir|<ul><li>[x] </li></ul>|
+|PB-4-3|Sistema de propostas de consulta - Criar endpoint para Remover solicitações|...|?|A definir|<ul><li>[x] </li></ul>|
 
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação
 |:---|:---|:---|
+| ... | ... | ... |
+| ... | ... | ... |
 | ... | ... | ... |
 | ... | ... | ... |
 | ... | ... | ... |
