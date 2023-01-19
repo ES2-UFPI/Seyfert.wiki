@@ -40,7 +40,7 @@
 |PB-3-4|Sistema de solicitações - Tela de ver consulta|...|4|A definir|<ul><li>[ ] </li></ul>|
 |PB-3-4|Sistema de solicitações - Criar endpoint para ver consulta|...|1|A definir|<ul><li>[ ] </li></ul>|
 |PB-4-1|Sistema de propostas de consulta - Tela de cadastro de proposta de consulta|...|3|A definir|<ul><li>[ ] </li></ul>|
-|PB-4-1|Sistema de propostas de consulta - Criar endpoint para cadastro de proposta de consulta|...|1|A definir|<ul><li>[] </li></ul>|
+|PB-4-1|Sistema de propostas de consulta - Criar endpoint para cadastro de proposta de consulta|...|1|A definir|<ul><li>[ ] </li></ul>|
 |PB-4-2|Sistema de propostas de consulta - Tela de listar propostas de solicitações|...|4|A definir|<ul><li>[ ] </li></ul>|
 |PB-4-2|Sistema de propostas de consulta - Criar endpoint para listar propostas de solicitações|...|2|A definir|<ul><li>[ ] </li></ul>|
 |PB-4-3|Sistema de propostas de consulta - Criar endpoint para Remover propostas|...|1|A definir|<ul><li>[ ] </li></ul>|
