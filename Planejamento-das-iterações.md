@@ -32,18 +32,16 @@
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-|PB-3-1|Sistema de solicitações - Tela de Cadastro de solicitações|[#4](https://github.com/ES2-UFPI/Seyfert/issues/4)|1|A definir|<ul><li>[ ] </li></ul>|
-|PB-3-1|Sistema de solicitações - Criar endpoint para cadastro de solicitações|[#5](https://github.com/ES2-UFPI/Seyfert/issues/5)|1|A definir|<ul><li>[ ] </li></ul>|
-|PB-3-2|Sistema de solicitações - Tela de Listagem de solicitação|[#6](https://github.com/ES2-UFPI/Seyfert/issues/6)|4|A definir|<ul><li>[ ] </li></ul>|
-|PB-3-2|Sistema de solicitações - Criar endpoint para listagem de solicitação|[#7](https://github.com/ES2-UFPI/Seyfert/issues/7)|2|A definir|<ul><li>[ ] </li></ul>|
-|PB-3-3|Sistema de solicitações - Criar endpoint para remoção de solicitação|[#8](https://github.com/ES2-UFPI/Seyfert/issues/8)|1|A definir|<ul><li>[ ] </li></ul>|
-|PB-3-4|Sistema de solicitações - Tela de ver consulta|[#9](https://github.com/ES2-UFPI/Seyfert/issues/9)|4|A definir|<ul><li>[ ] </li></ul>|
-|PB-3-4|Sistema de solicitações - Criar endpoint para ver consulta|[#10](https://github.com/ES2-UFPI/Seyfert/issues/10)|1|A definir|<ul><li>[ ] </li></ul>|
-|PB-4-1|Sistema de propostas de consulta - Tela de cadastro de proposta de consulta|[#11](https://github.com/ES2-UFPI/Seyfert/issues/11)|3|A definir|<ul><li>[ ] </li></ul>|
-|PB-4-1|Sistema de propostas de consulta - Criar endpoint para cadastro de proposta de consulta|[#12](https://github.com/ES2-UFPI/Seyfert/issues/12)|1|A definir|<ul><li>[ ] </li></ul>|
-|PB-4-2|Sistema de propostas de consulta - Tela de listar propostas de solicitações|[#13](https://github.com/ES2-UFPI/Seyfert/issues/13)|4|A definir|<ul><li>[ ] </li></ul>|
-|PB-4-2|Sistema de propostas de consulta - Criar endpoint para listar propostas de solicitações|[#14](https://github.com/ES2-UFPI/Seyfert/issues/14)|2|A definir|<ul><li>[ ] </li></ul>|
-|PB-4-3|Sistema de propostas de consulta - Criar endpoint para Remover propostas|[#15](https://github.com/ES2-UFPI/Seyfert/issues/15)|1|A definir|<ul><li>[ ] </li></ul>|
+|PB-3-1 Cadastro e Gerencimento de Solicitações|Tela de Cadastro de solicitações|[#4](https://github.com/ES2-UFPI/Seyfert/issues/4)|1|A definir|<ul><li>[ ] </li></ul>|
+|PB-3-1 Cadastro e Gerencimento de Solicitações|Criar endpoint para cadastro de solicitações|[#5](https://github.com/ES2-UFPI/Seyfert/issues/5)|1|A definir|<ul><li>[ ] </li></ul>|
+|PB-3-2 Cadastro e Gerencimento de Solicitações|Tela de Listagem de solicitação|[#6](https://github.com/ES2-UFPI/Seyfert/issues/6)|4|A definir|<ul><li>[ ]</li></ul>|
+|PB-3-2 Cadastro e Gerencimento de Solicitações|Criar endpoint para listagem de solicitação|[#7](https://github.com/ES2-UFPI/Seyfert/issues/7)|2|A definir|<ul><li>[ ]</li></ul>|
+|PB-3-4 Cadastro e Gerencimento de Solicitações|Tela de ver consulta|[#9](https://github.com/ES2-UFPI/Seyfert/issues/9)|4|A definir|<ul><li>[ ] </li></ul>|
+|PB-3-4 Cadastro e Gerencimento de Solicitações|Criar endpoint para ver consulta|[#10](https://github.com/ES2-UFPI/Seyfert/issues/10)|1|A definir|<ul><li>[ ] </li></ul>|
+|PB-4-1 Cadastro e gerenciamento de Propostas de Consultas|Tela de cadastro de proposta de consulta|[#11](https://github.com/ES2-UFPI/Seyfert/issues/11)|3|A definir|<ul><li>[ ] </li></ul>|
+|PB-4-1 Cadastro e gerenciamento de Propostas de Consultas|Criar endpoint para cadastro de proposta de consulta|[#12](https://github.com/ES2-UFPI/Seyfert/issues/12)|1|A definir|<ul><li>[ ] </li></ul>|
+|PB-4-2 Cadastro e gerenciamento de Propostas de Consultas|Tela de listar propostas de solicitações|[#13](https://github.com/ES2-UFPI/Seyfert/issues/13)|4|A definir|<ul><li>[ ] </li></ul>|
+|PB-4-2 Cadastro e gerenciamento de Propostas de Consultas|Criar endpoint para listar propostas de solicitações|[#14](https://github.com/ES2-UFPI/Seyfert/issues/14)|2|A definir|<ul><li>[ ] </li></ul>|
 
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação
