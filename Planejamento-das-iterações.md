@@ -34,8 +34,8 @@
 |:---|:---|:---|:--- |:---|:---|
 |PB-3-1 Cadastro e Gerencimento de Solicitações|Tela de Cadastro de solicitações|[#4](https://github.com/ES2-UFPI/Seyfert/issues/4)|1|A definir|<ul><li>[ ] </li></ul>|
 |PB-3-1 Cadastro e Gerencimento de Solicitações|Criar endpoint para cadastro de solicitações|[#5](https://github.com/ES2-UFPI/Seyfert/issues/5)|1|A definir|<ul><li>[ ] </li></ul>|
-|PB-3-2 Cadastro e Gerencimento de Solicitações|Tela de Listagem de solicitação|[#6](https://github.com/ES2-UFPI/Seyfert/issues/6)|4|A definir|<ul><li>[ ]</li></ul>|
-|PB-3-2 Cadastro e Gerencimento de Solicitações|Criar endpoint para listagem de solicitação|[#7](https://github.com/ES2-UFPI/Seyfert/issues/7)|2|A definir|<ul><li>[ ]</li></ul>|
+|PB-3-2 Cadastro e Gerencimento de Solicitações|Tela de Listagem de solicitação|[#6](https://github.com/ES2-UFPI/Seyfert/issues/6)|4|A definir|<ul><li>[ ] </li></ul>|
+|PB-3-2 Cadastro e Gerencimento de Solicitações|Criar endpoint para listagem de solicitação|[#7](https://github.com/ES2-UFPI/Seyfert/issues/7)|2|A definir|<ul><li>[ ] </li></ul>|
 |PB-3-4 Cadastro e Gerencimento de Solicitações|Tela de ver consulta|[#9](https://github.com/ES2-UFPI/Seyfert/issues/9)|4|A definir|<ul><li>[ ] </li></ul>|
 |PB-3-4 Cadastro e Gerencimento de Solicitações|Criar endpoint para ver consulta|[#10](https://github.com/ES2-UFPI/Seyfert/issues/10)|1|A definir|<ul><li>[ ] </li></ul>|
 |PB-4-1 Cadastro e gerenciamento de Propostas de Consultas|Tela de cadastro de proposta de consulta|[#11](https://github.com/ES2-UFPI/Seyfert/issues/11)|3|A definir|<ul><li>[ ] </li></ul>|
