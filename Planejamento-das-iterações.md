@@ -7,7 +7,7 @@
 | Data | Versão | Descrição | Ator
 | --- | --- | --- | ---|
 | 18/01/2023 | 0.1 | Sprint 1: Planejamento | [Matheus Luís Webber](https://github.com/Mathwebb) |
-| 21/01/2023 | 0.2 | Sprint 1: Planejamento | [Járdesson Ribeiro Dos Santos](https://github.com/jardessonribeiroTI)) |
+| 21/01/2023 | 0.2 | Sprint 1: Planejamento | [Járdesson Ribeiro Dos Santos](https://github.com/jardessonribeiroTI) |
 
 
 # 1º Iteração
