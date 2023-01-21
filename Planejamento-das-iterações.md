@@ -32,7 +32,7 @@
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-|PB-3-1 Cadastro e Gerenciamento de Solicitações|Tela de Cadastro de solicitações|[#4](https://github.com/ES2-UFPI/Seyfert/issues/4)|1|A definir|<ul><li>[ ] </li></ul>|
+|PB-3-1 Cadastro e Gerenciamento de Solicitações|Tela de Cadastro de solicitações - Só visão do paciente|[#4](https://github.com/ES2-UFPI/Seyfert/issues/4)|1|A definir|<ul><li>[ ] </li></ul>|
 |PB-3-1 Cadastro e Gerenciamento de Solicitações|Criar endpoint para cadastro de solicitações|[#5](https://github.com/ES2-UFPI/Seyfert/issues/5)|1|A definir|<ul><li>[ ] </li></ul>|
 |PB-3-2 Cadastro e Gerenciamento de Solicitações|Tela de Listagem de solicitação - Visão do paciente|[#16](https://github.com/ES2-UFPI/Seyfert/issues/16)|4|A definir|<ul><li>[ ] </li></ul>|
 |PB-3-2 Cadastro e Gerenciamento de Solicitações|Tela de Listagem de solicitação - Visão do médico|[#6](https://github.com/ES2-UFPI/Seyfert/issues/6)|4|A definir|<ul><li>[ ] </li></ul>|
