@@ -43,7 +43,8 @@
 |PB-3-4 Cadastro e Gerenciamento de Solicitações | Criar endpoint para visualização de consulta|[#10](https://github.com/ES2-UFPI/Seyfert/issues/10)|1|A definir|<ul><li>[ ] </li></ul>|
 |PB-4-1 Cadastro e gerenciamento de Propostas de Consultas | Tela de cadastro de proposta de consulta|[#11](https://github.com/ES2-UFPI/Seyfert/issues/11)|3|A definir|<ul><li>[ ] </li></ul>|
 |PB-4-1 Cadastro e gerenciamento de Propostas de Consultas | Criar endpoint para cadastro de proposta de consulta|[#12](https://github.com/ES2-UFPI/Seyfert/issues/12)|1|A definir|<ul><li>[ ] </li></ul>|
-|PB-4-2 Cadastro e gerenciamento de Propostas de Consultas | Tela de listar propostas de solicitações|[#13](https://github.com/ES2-UFPI/Seyfert/issues/13)|4|A definir|<ul><li>[ ] </li></ul>|
+|PB-4-2 Cadastro e gerenciamento de Propostas de Consultas | Tela de listar propostas de solicitações - Visão do paciente|[#13](https://github.com/ES2-UFPI/Seyfert/issues/13)|4|A definir|<ul><li>[ ] </li></ul>|
+|PB-4-2 Cadastro e gerenciamento de Propostas de Consultas | Tela de listar propostas de solicitações - Visão do médico|[#18](https://github.com/ES2-UFPI/Seyfert/issues/18)|4|A definir|<ul><li>[ ] </li></ul>|
 |PB-4-2 Cadastro e gerenciamento de Propostas de Consultas | Criar endpoint para listar propostas de solicitações|[#14](https://github.com/ES2-UFPI/Seyfert/issues/14)|2|A definir|<ul><li>[ ] </li></ul>|
 
 ## Avaliação do Desempenho
