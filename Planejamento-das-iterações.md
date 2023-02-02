@@ -37,7 +37,7 @@
 |PB-3-1 Cadastro e Gerenciamento de Solicitações | Criar endpoint para cadastro de solicitações|[#5](https://github.com/ES2-UFPI/Seyfert/issues/5)|1| Járdesson Ribeiro |<ul><li>[ X ] </li></ul>|
 |PB-3-2 Cadastro e Gerenciamento de Solicitações | Tela de Listagem de solicitação - Visão do paciente|[#16](https://github.com/ES2-UFPI/Seyfert/issues/16)|4| Pedro Henrique |<ul><li>[ X ] </li></ul>|
 |PB-3-2 Cadastro e Gerenciamento de Solicitações | Tela de Listagem de solicitação - Visão do médico|[#6](https://github.com/ES2-UFPI/Seyfert/issues/6)|4| Felipe Santiago |<ul><li>[ X ] </li></ul>|
-|PB-3-2 Cadastro e Gerenciamento de Solicitações | Criar endpoint para listagem de solicitação|[#7](https://github.com/ES2-UFPI/Seyfert/issues/7)|2|A definir|<ul><li>[ X ] </li></ul>|
+|PB-3-2 Cadastro e Gerenciamento de Solicitações | Criar endpoint para listagem de solicitação|[#7](https://github.com/ES2-UFPI/Seyfert/issues/7)|2| Matheus Luiz Webber |<ul><li>[ X ] </li></ul>|
 |PB-3-4 Cadastro e Gerenciamento de Solicitações | Tela de visualização de consulta - Visão do paciente|[#17](https://github.com/ES2-UFPI/Seyfert/issues/17)|4| Járdesson Ribeiro |<ul><li>[ X ] </li></ul>|
 |PB-3-4 Cadastro e Gerenciamento de Solicitações | Tela de visualização de consulta - Visão do médico|[#9](https://github.com/ES2-UFPI/Seyfert/issues/9)|4| Járdesson Ribeiro  |<ul><li>[ X ] </li></ul>|
 |PB-3-4 Cadastro e Gerenciamento de Solicitações | Criar endpoint para visualização de consulta|[#10](https://github.com/ES2-UFPI/Seyfert/issues/10)|1| Matheus Luiz Webber |<ul><li>[ X ] </li></ul>|
