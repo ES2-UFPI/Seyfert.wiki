@@ -61,7 +61,7 @@
 
 ### Planejado
 - Criação de tela e endpoint para cadastro de solicitação 
-- Criação de teka e endpoint para cadastro de proposta
+- Criação de tela e endpoint para cadastro de proposta
 - Criação de tela e endpoint para listagem de solicitações
 - Criação de tela e endpoint para listagem de propostas
 - Criação de tela e endpoint para visualização de consulta
