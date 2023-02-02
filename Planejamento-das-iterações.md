@@ -48,22 +48,25 @@
 |PB-4-2 Cadastro e gerenciamento de Propostas de Consultas | Criar endpoint para listar propostas de solicitações|[#14](https://github.com/ES2-UFPI/Seyfert/issues/14)|2| Járdesson Ribeiro |<ul><li>[ X ] </li></ul>|
 
 ## Avaliação do Desempenho
-| Membro | Desempenho | Avaliação
-| Járdesson Ribeiro|:---|:---|
-| Matheus Luiz Webber| ... | ... |
-| Pedro Henrique| ... | ... |
-| Felipe Santiago| ... | ... |
-| Gabriel Fernandes | ... | ... |
+| Membro            | Desempenho | Avaliação |
+|:--- |:--- |:--- |
+| Járdesson Ribeiro| Teve bom desempenho, propôs soluções, implementou códigos para referência | 1.4 |
+| Matheus Luiz| Teve bom desempenho, conseguiu entregar de forma autônoma | 1.2 |
+| Felipe Santiago | Teve bom desempenho, mas teve impedimentos técnicos | 0.8 |
+| Pedro Henrique | Teve bom desempenho, mas teve impedimentos técnicos | 0.8 |
+| Gabriel Fernandes | Teve bom desempenho, mas teve impedimentos técnicos | 0.8 |
 
 ## Sprint Review
 
 ### Planejado
-
-- ...
+- Criação de tela e endpoint para cadastro de solicitação 
+- Criação de teka e endpoint para cadastro de proposta
+- Criação de tela e endpoint para listagem de solicitações
+- Criação de tela e endpoint para listagem de propostas
+- Criação de tela e endpoint para visualização de consulta
 
 ### Implementado
-
-- ...
+- Só não foi implementado a tela e o endpoint para cadastro de proposta 
 
 ## Sprint Retrospective
 
