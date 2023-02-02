@@ -49,12 +49,11 @@
 
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação
-|:---|:---|:---|
-| ... | ... | ... |
-| ... | ... | ... |
-| ... | ... | ... |
-| ... | ... | ... |
-| ... | ... | ... |
+| Járdesson Ribeiro|:---|:---|
+| Matheus Luiz Webber| ... | ... |
+| Pedro Henrique| ... | ... |
+| Felipe Santiago| ... | ... |
+| Gabriel Fernandes | ... | ... |
 
 ## Sprint Review
 
