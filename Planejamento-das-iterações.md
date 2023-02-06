@@ -73,7 +73,7 @@
 
 ### Problemas
 - Falta de domínio da tecnologia por alguns membros da equipe que estão conhecendo-a agora
-- Falta de organização na resolução das atividades ocasionando atrasos de entrega e sobrecarregando alguns membros da equipe
+- Falta de organização na resolução das atividades e na comunicação entre os membros ocasionou atrasos de entrega e sobrecarregou alguns membros da equipe
 - Pouco tempo para desenvolvimento atrelado ao baixo domínio da tecnologia resultou em algumas atividades atrasadas
 
 ### Ações
