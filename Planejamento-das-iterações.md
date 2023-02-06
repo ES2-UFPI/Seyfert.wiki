@@ -72,17 +72,14 @@
 ## Sprint Retrospective
 
 ### Problemas
-- Falta de domínio da tecnologia
-- Problemas na comunicação da equipe
-- Falta de organização
-- Problemas na configuração do ambiente de desenvolvimento
-- Pouco tempo para desenvolvimento
-- Poucas telas funcionais
+- Falta de domínio da tecnologia por alguns membros da equipe que estão conhecendo-a agora
+- Falta de organização na resolução das atividades ocasionando atrasos de entrega e sobrecarregando alguns membros da equipe
+- Pouco tempo para desenvolvimento atrelado ao baixo domínio da tecnologia resultou em algumas atividades atrasadas
 
 ### Ações
-
-- ...
-
+- Dedicar mais tempo para conhecer e dominar a tecnologia usada no projeto
+- Incentivar a proatividade dos membros da equipe na comunicação
+- Garantir uma distribuição mais adequada das tarefas
 
 ***
 
