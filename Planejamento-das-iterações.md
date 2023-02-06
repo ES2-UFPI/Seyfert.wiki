@@ -72,8 +72,12 @@
 ## Sprint Retrospective
 
 ### Problemas
-
-- ...
+- Falta de domínio da tecnologia
+- Problemas na comunicação da equipe
+- Falta de organização
+- Problemas na configuração do ambiente de desenvolvimento
+- Pouco tempo para desenvolvimento
+- Poucas telas funcionais
 
 ### Ações
 
