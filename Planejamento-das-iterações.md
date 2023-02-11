@@ -108,7 +108,13 @@
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-|PB-3-1 Cadastro e Gerenciamento de Solicitações | Tela de Cadastro de solicitações - Só visão do paciente | [#4](https://github.com/ES2-UFPI/Seyfert/issues/4) | 1| Járdesson Ribeiro | <ul><li>[X] </li></ul>|
+|PB-5-1 Cadastro e gerenciamento de Propostas de Consultas | Tela de Cadastrar proposta de consulta | [#]() | |  | <ul><li>[] </li></ul>|
+|PB-5-1 Cadastro e Gerenciamento de Horários Médicos | Criar endpoint para Cadastrar proposta de consulta | [#]() | |  | <ul><li>[] </li></ul>|
+|PB-5-3 Cadastro e gerenciamento de Propostas de Consultas | Tela de Remover propostas | [#]() | |  | <ul><li>[] </li></ul>|
+|PB-5-3 Cadastro e Gerenciamento de Horários Médicos | Criar endpoint para Remover propostas | [#]() | |  | <ul><li>[] </li></ul>|
+|PB-6-1 Cadastro e Gerenciamento de Horários Médicos | Tela de Cadastrar e alterar horários disponíveis | [#]() | |  | <ul><li>[] </li></ul>|
+|PB-6-1 Cadastro e Gerenciamento de Horários Médicos | Criar endpoint para Cadastrar horários disponíveis | [#]() | |  | <ul><li>[] </li></ul>|
+|PB-6-2 Cadastro e Gerenciamento de Horários Médicos | Criar endpoint para Alterar horários disponíveis | [#]() | |  | <ul><li>[] </li></ul>|
 
 ## Avaliação do Desempenho
 | Membro            | Desempenho | Avaliação |
