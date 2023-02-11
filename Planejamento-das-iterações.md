@@ -29,7 +29,7 @@
 | Papel | Nome |
 |:---|:---|
 | Desenvolvedor e Avaliador |[Felipe Santiago](https://github.com/felipes4ntiago)|
-| Desenvolvedor e Avaliador |[Járdesson Ribeiro](https://github.com/jardessonribeiroTI)|
+| Desenvolvedor, Avaliador e Líder |[Járdesson Ribeiro](https://github.com/jardessonribeiroTI)|
 | Desenvolvedor e Avaliador |[João Gabriel](https://github.com/jgbrands)|
 | Desenvolvedor e Avaliador |[Matheus Webber](https://github.com/Mathwebb)|
 | Desenvolvedor e Avaliador |[Pedro Henryque](https://github.com/Pedro-H-Nery)|
@@ -87,10 +87,95 @@
 ***
 
 # 2º Iteração
-...
+## Informações do Sprint
+| Descrição | Valor |
+|:--- |:--- |
+| Data de Início | 14/02/2023|
+| Data de Término| 28/02/2023 |
+| Total de Pontos | 25 |
+| Duração | 14 dias |
+| Líder | [Pedro Henrique](https://github.com/Pedro-H-Nery) |
+
+## Papéis
+| Papel | Nome |
+|:---|:---|
+| Desenvolvedor e Avaliador |[Felipe Santiago](https://github.com/felipes4ntiago)|
+| Desenvolvedor e Avaliador |[Járdesson Ribeiro](https://github.com/jardessonribeiroTI)|
+| Desenvolvedor e Avaliador |[João Gabriel](https://github.com/jgbrands)|
+| Desenvolvedor e Avaliador |[Matheus Webber](https://github.com/Mathwebb)|
+| Desenvolvedor, Avaliador e Líder |[Pedro Henryque](https://github.com/Pedro-H-Nery)|
+
+## História Planejada do Sprint
+| Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
+|:---|:---|:---|:--- |:---|:---|
+|PB-3-1 Cadastro e Gerenciamento de Solicitações | Tela de Cadastro de solicitações - Só visão do paciente | [#4](https://github.com/ES2-UFPI/Seyfert/issues/4) | 1| Járdesson Ribeiro | <ul><li>[X] </li></ul>|
+
+## Avaliação do Desempenho
+| Membro            | Desempenho | Avaliação |
+|:--- |:--- |:--- |
+| Járdesson Ribeiro| Sem comentários |  |
+| Matheus Luiz| Sem comentários |  |
+| Felipe Santiago | Sem comentários |  |
+| Pedro Henrique | Sem comentários |  |
+| Gabriel Fernandes | Sem comentários |  |
+
+## Sprint Review
+
+### Planejado
+
+### Implementado
+
+## Sprint Retrospective
+
+### Problemas
+
+### Ações
 
 ***
 
 # 3º Iteração
-...
+
+## Informações do Sprint
+| Descrição | Valor |
+|:--- |:--- |
+| Data de Início | |
+| Data de Término|  |
+| Total de Pontos | |
+| Duração |  |
+| Líder | []() |
+
+## Papéis
+| Papel | Nome |
+|:---|:---|
+| Desenvolvedor e Avaliador |[Felipe Santiago](https://github.com/felipes4ntiago)|
+| Desenvolvedor e Avaliador |[Járdesson Ribeiro](https://github.com/jardessonribeiroTI)|
+| Desenvolvedor e Avaliador |[João Gabriel](https://github.com/jgbrands)|
+| Desenvolvedor e Avaliador |[Matheus Webber](https://github.com/Mathwebb)|
+| Desenvolvedor, Avaliador e Líder |[Pedro Henryque](https://github.com/Pedro-H-Nery)|
+
+## História Planejada do Sprint
+| Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
+|:---|:---|:---|:--- |:---|:---|
+|PB-3-1 Cadastro e Gerenciamento de Solicitações | Tela de Cadastro de solicitações - Só visão do paciente | [#4](https://github.com/ES2-UFPI/Seyfert/issues/4) | 1| Járdesson Ribeiro | <ul><li>[X] </li></ul>|
+
+## Avaliação do Desempenho
+| Membro            | Desempenho | Avaliação |
+|:--- |:--- |:--- |
+| Járdesson Ribeiro| Sem comentários |  |
+| Matheus Luiz| Sem comentários |  |
+| Felipe Santiago | Sem comentários |  |
+| Pedro Henrique | Sem comentários |  |
+| Gabriel Fernandes | Sem comentários |  |
+
+## Sprint Review
+
+### Planejado
+
+### Implementado
+
+## Sprint Retrospective
+
+### Problemas
+
+### Ações
 
