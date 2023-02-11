@@ -108,13 +108,23 @@
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-|PB-5-1 Cadastro e gerenciamento de Propostas de Consultas | Tela de Cadastrar proposta de consulta | [#]() | |  | <ul><li>[] </li></ul>|
-|PB-5-1 Cadastro e Gerenciamento de Horários Médicos | Criar endpoint para Cadastrar proposta de consulta | [#]() | |  | <ul><li>[] </li></ul>|
-|PB-5-3 Cadastro e gerenciamento de Propostas de Consultas | Tela de Remover propostas | [#]() | |  | <ul><li>[] </li></ul>|
-|PB-5-3 Cadastro e Gerenciamento de Horários Médicos | Criar endpoint para Remover propostas | [#]() | |  | <ul><li>[] </li></ul>|
-|PB-6-1 Cadastro e Gerenciamento de Horários Médicos | Tela de Cadastrar e alterar horários disponíveis | [#]() | |  | <ul><li>[] </li></ul>|
-|PB-6-1 Cadastro e Gerenciamento de Horários Médicos | Criar endpoint para Cadastrar horários disponíveis | [#]() | |  | <ul><li>[] </li></ul>|
-|PB-6-2 Cadastro e Gerenciamento de Horários Médicos | Criar endpoint para Alterar horários disponíveis | [#]() | |  | <ul><li>[] </li></ul>|
+|PB-3-1 Cadastro e Gerenciamento de Solicitações | Tela de Listagem de solicitações - visão do paciente | [#](https://github.com/ES2-UFPI/Seyfert/issues/4) | |  |<ul><li>[ ] </li></ul>|
+|PB-3-2 Cadastro e Gerenciamento de Solicitações | Tela de listagem de propostas em solicitações - Visão do Médico | [#](https://github.com/ES2-UFPI/Seyfert/issues/4) | |  |<ul><li>[ ] </li></ul>|
+|PB-4-1 Cadastro e Gerenciamento de Consultas | Tela de listagem de consulta | [#](https://github.com/ES2-UFPI/Seyfert/issues/4) | |  |<ul><li>[ ] </li></ul>|
+|PB-4-1 Cadastro e Gerenciamento de Consultas | Endpoint de listagem de consulta -  | [#](https://github.com/ES2-UFPI/Seyfert/issues/4) | |  |<ul><li>[ ] </li></ul>|
+|PB-4-2 Cadastro e Gerenciamento de Consultas | Endpoint de buscar consultas | [#](https://github.com/ES2-UFPI/Seyfert/issues/4) | |  |<ul><li>[ ] </li></ul>|
+|PB-4-3 Cadastro e Gerenciamento de Consultas | Tela de visualizar histórico de consultas | [#](https://github.com/ES2-UFPI/Seyfert/issues/4) | |  |<ul><li>[ ] </li></ul>|
+|PB-4-3 Cadastro e Gerenciamento de Consultas | Endpoint de visualizar histórico de consultas | [#](https://github.com/ES2-UFPI/Seyfert/issues/4) | |  |<ul><li>[ ] </li></ul>|
+|PB-4-4 Cadastro e Gerenciamento de Consultas | Tela de agendamento de consultas | [#](https://github.com/ES2-UFPI/Seyfert/issues/4) | |  |<ul><li>[ ] </li></ul>|
+|PB-4-4 Cadastro e Gerenciamento de Consultas | Endpoint de agendamento de consultas | [#](https://github.com/ES2-UFPI/Seyfert/issues/4) | |  |<ul><li>[ ] </li></ul>|
+|PB-4-5 Cadastro e Gerenciamento de Consultas | Endpoint de cadastro detalhes de consulta| [#](https://github.com/ES2-UFPI/Seyfert/issues/4) | |  |<ul><li>[ ] </li></ul>|
+|PB-4-6 Cadastro e Gerenciamento de Consultas | Tela para cancelar consulta | [#](https://github.com/ES2-UFPI/Seyfert/issues/4) | |  |<ul><li>[ ] </li></ul>|
+|PB-4-6 Cadastro e Gerenciamento de Consultas | Endpoint para cancelar consulta | [#](https://github.com/ES2-UFPI/Seyfert/issues/4) | |  |<ul><li>[ ] </li></ul>|
+|PB-5-1 Cadastro e gerenciamento de Propostas de Consultas | Tela de Cadastrar proposta de consulta | [#]() | |  |<ul><li>[ ] </li></ul>|
+|PB-5-1 Cadastro e Gerenciamento de Horários Médicos | Criar endpoint para Cadastrar proposta de consulta | [#]() | |  |<ul><li>[ ] </li></ul>|
+|PB-6-1 Cadastro e Gerenciamento de Horários Médicos | Tela de Cadastrar e alterar horários disponíveis | [#]() | |  |<ul><li>[ ] </li></ul>|
+|PB-6-1 Cadastro e Gerenciamento de Horários Médicos | Criar endpoint para Cadastrar horários disponíveis | [#]() | |  |<ul><li>[ ] </li></ul>|
+|PB-6-2 Cadastro e Gerenciamento de Horários Médicos | Criar endpoint para Alterar horários disponíveis | [#]() | |  |<ul><li>[ ] </li></ul>|
 
 ## Avaliação do Desempenho
 | Membro            | Desempenho | Avaliação |
