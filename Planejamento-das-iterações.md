@@ -9,6 +9,9 @@
 | 18/01/2023 | 0.1 | Sprint 1: Planejamento | [Matheus Luís Webber](https://github.com/Mathwebb) |
 | 21/01/2023 | 0.2 | Sprint 1: Planejamento | [Járdesson Ribeiro Dos Santos](https://github.com/jardessonribeiroTI) |
 | 01/02/2023 | 0.3 | Sprint 1: Planejamento | [Járdesson Ribeiro Dos Santos](https://github.com/jardessonribeiroTI) |
+| 02/02/2023 | 0.3 | Sprint 1: Review       | [Járdesson Ribeiro Dos Santos](https://github.com/jardessonribeiroTI) |
+| 06/02/2023 | 0.3 | Sprint 1: Retrospectiva| [Járdesson Ribeiro Dos Santos](https://github.com/jardessonribeiroTI) |
+
 
 
 # 1º Iteração
