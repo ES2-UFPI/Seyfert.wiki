@@ -92,7 +92,7 @@
 |:--- |:--- |
 | Data de Início | 14/02/2023|
 | Data de Término| 28/02/2023 |
-| Total de Pontos | 25 |
+| Total de Pontos | 86 |
 | Duração | 14 dias |
 | Líder | [Pedro Henrique](https://github.com/Pedro-H-Nery) |
 
