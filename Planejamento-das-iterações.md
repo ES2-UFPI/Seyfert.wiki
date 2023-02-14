@@ -172,7 +172,7 @@
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-|PB-3-1 Cadastro e Gerenciamento de Solicitações | Tela de Cadastro de solicitações - Só visão do paciente | [#4](https://github.com/ES2-UFPI/Seyfert/issues/4) | 1| Járdesson Ribeiro | <ul><li>[X] </li></ul>|
+|Grupo da funcionalidade ex: PB-4-1 | Tela de Cadastro de solicitações | [Nº issue](https://github.com/ES2-UFPI/Seyfert/issues/4) | points| Responsável | <ul><li>[ ] </li></ul>|
 
 ## Avaliação do Desempenho
 | Membro            | Desempenho | Avaliação |
