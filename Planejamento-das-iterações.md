@@ -11,6 +11,9 @@
 | 01/02/2023 | 0.3 | Sprint 1: Planejamento | [Járdesson Ribeiro Dos Santos](https://github.com/jardessonribeiroTI) |
 | 02/02/2023 | 0.3 | Sprint 1: Review       | [Járdesson Ribeiro Dos Santos](https://github.com/jardessonribeiroTI) |
 | 06/02/2023 | 0.3 | Sprint 1: Retrospectiva| [Járdesson Ribeiro Dos Santos](https://github.com/jardessonribeiroTI) |
+| 14/01/2023 | 0.4 | Sprint 2: Planejamento | [Pedro Henryque](https://github.com/Pedro-H-Nery) |
+| 01/02/2023 | 0.5 | Sprint 2: Review| [Pedro Henryque](https://github.com/Pedro-H-Nery) |
+| 02/02/2023 | 0.5 | Sprint 2: Retrospectiva| [Pedro Henryque](https://github.com/Pedro-H-Nery) |
 
 
 
@@ -94,7 +97,7 @@
 | Data de Término| 28/02/2023 |
 | Total de Pontos | 86 |
 | Duração | 14 dias |
-| Líder | [Pedro Henrique](https://github.com/Pedro-H-Nery) |
+| Líder | [Pedro Henryque](https://github.com/Pedro-H-Nery) |
 
 ## Papéis
 | Papel | Nome |
@@ -138,6 +141,17 @@
 ## Sprint Review
 
 ### Planejado
+- Criação de tela e endpoint para listagem de consulta
+- Criação de tela de listagem de solicitações na visão do paciente
+- Criação de tela de listagem de propostas em solicitações na visão do médico
+- Criação de tela e endpoint para visualizar histórico de consulta
+- Criação de endpoint para buscar consulta
+- Criação de tela e endpoint para agendamento de consultas
+- Criação de tela e endpoint para cancelar consulta
+- Criação de endpoint para cadastro de detalhes da consulta
+- Criação de tela e endpoint para agendamento de consultas
+- Criação de tela e endpoint para cadastrar proposta de consulta
+- Criação de tela e endpoint para cadastrar e alterar horários disponíveis do médico
 
 ### Implementado
 
