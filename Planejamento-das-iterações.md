@@ -142,7 +142,7 @@
 - Járdesson Ribeiro: 
 - Matheus Luiz: 
 - Felipe Santiago: 
-- Pedro Henryque: 
+- Pedro Henryque: Fez as telas de listagem de consultas, listagem de solicitações, histórico de consulta e a de cadastrar horários disponíveis mas não terminou a tela de alterar horários disponíveis.
 - Gabriel Fernandes: 
 
 ## Sprint Review
