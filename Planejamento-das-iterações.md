@@ -154,12 +154,24 @@
 - Criação de tela e endpoint para cadastrar e alterar horários disponíveis do médico
 
 ### Implementado
+- Criação de tela de listagem de propostas em solicitações na visão do médico
+- Criação de tela de listagem de solicitações na visão do paciente
+- Criação de tela para visualizar histórico de consulta
+- Criação de tela e endpoint para listagem de consulta
+- Criação de endpoint para cadastro de detalhes da consulta
+- Criação de endpoint para cancelar consulta
+- Criação de tela e endpoint para cadastrar proposta de consulta
+- Criação de tela e endpoint para cadastrar horários disponíveis do médico
 
 ## Sprint Retrospective
 
 ### Problemas
+- Alguns membros melhoraram no uso da tecnologia mas a falta de domínio continua sendo um problema
+- Falta de organização na resolução das atividades e na comunicação entre os membros ocasionou atrasos de entrega
 
 ### Ações
+- Dedicar mais tempo para conhecer e dominar a tecnologia usada no projeto
+- Tentar criar uma organização de tarefas e metas bem definidas no início da próxima sprint
 
 ***
 
