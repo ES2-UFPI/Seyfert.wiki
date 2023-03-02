@@ -132,11 +132,11 @@
 ## Avaliação do Desempenho
 | Membro            | Desempenho | Avaliação |
 |:--- |:--- |:--- |
-| Járdesson Ribeiro| Sem comentários |  |
-| Matheus Luiz| Sem comentários |  |
-| Felipe Santiago | Sem comentários |  |
-| Pedro Henrique | Sem comentários |  |
-| Gabriel Fernandes | Sem comentários |  |
+| Járdesson Ribeiro| Teve bom desempenho, ajudou o grupo a entender mais a tecnologia e conseguiu fazer o que era necessário | 1.0 |
+| Matheus Luiz| Teve bom desempenho, ajudou o grupo a entender mais a tecnologia e conseguiu fazer o que era necessário | 1.0 |
+| Felipe Santiago | Teve bom desempenho e conseguiu fazer o que era necessário | 1.0 |
+| Pedro Henrique | Teve bom desempenho e conseguiu fazer o que era necessário | 1.0 |
+| Gabriel Fernandes | Teve bom desempenho e conseguiu fazer o que era necessário | 1.0 |
 
 ## Sprint Review
 
