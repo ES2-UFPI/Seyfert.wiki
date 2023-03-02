@@ -138,13 +138,6 @@
 | Pedro Henrique | Teve bom desempenho e conseguiu fazer o que era necessário | 1.0 |
 | Gabriel Fernandes | Teve bom desempenho e conseguiu fazer o que era necessário | 1.0 |
 
-## Atividades Desenvolvidas 
-- Járdesson Ribeiro: 
-- Matheus Luiz: 
-- Felipe Santiago: 
-- Pedro Henryque: Fez as telas de listagem de consultas, listagem de solicitações, histórico de consulta e a de cadastrar horários disponíveis mas não terminou a tela de alterar horários disponíveis.
-- Gabriel Fernandes: 
-
 ## Sprint Review
 
 ### Planejado
