@@ -14,7 +14,7 @@
 | 14/01/2023 | 0.4 | Sprint 2: Planejamento | [Pedro Henryque](https://github.com/Pedro-H-Nery) |
 | 01/02/2023 | 0.5 | Sprint 2: Review| [Pedro Henryque](https://github.com/Pedro-H-Nery) |
 | 02/02/2023 | 0.5 | Sprint 2: Retrospectiva| [Pedro Henryque](https://github.com/Pedro-H-Nery) |
-
+| 13/03/2023 | 0.6 | Sprint 3: Planejamento | [Matheus Webber](https://github.com/Mathwebb) |
 
 
 # 1º Iteração
