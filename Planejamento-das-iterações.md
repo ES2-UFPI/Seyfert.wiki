@@ -182,7 +182,7 @@
 |:--- |:--- |
 | Data de Início | 16/03/2023|
 | Data de Término| 28/03/2023 |
-| Total de Pontos | |
+| Total de Pontos | 50 |
 | Duração | 12 |
 | Líder | [Matheus Webber](https://github.com/Mathwebb) |
 
@@ -213,10 +213,10 @@
 ## Avaliação do Desempenho
 | Membro            | Desempenho | Avaliação |
 |:--- |:--- |:--- |
-| Járdesson Ribeiro| Sem comentários |  |
-| Matheus Luiz| Sem comentários |  |
-| Felipe Santiago | Sem comentários |  |
-| Pedro Henrique | Sem comentários |  |
+| Járdesson Ribeiro | Sem comentários |  |
+| Matheus Luiz      | Sem comentários |  |
+| Felipe Santiago   | Sem comentários |  |
+| Pedro Henrique    | Sem comentários |  |
 | Gabriel Fernandes | Sem comentários |  |
 
 ## Sprint Review
