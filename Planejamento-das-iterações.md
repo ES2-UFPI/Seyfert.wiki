@@ -180,11 +180,11 @@
 ## Informações do Sprint
 | Descrição | Valor |
 |:--- |:--- |
-| Data de Início | |
-| Data de Término|  |
+| Data de Início | 16/03/2023|
+| Data de Término| 28/03/2023 |
 | Total de Pontos | |
-| Duração |  |
-| Líder | []() |
+| Duração | 12 |
+| Líder | [Matheus Webber](https://github.com/Mathwebb) |
 
 ## Papéis
 | Papel | Nome |
@@ -192,13 +192,23 @@
 | Desenvolvedor e Avaliador |[Felipe Santiago](https://github.com/felipes4ntiago)|
 | Desenvolvedor e Avaliador |[Járdesson Ribeiro](https://github.com/jardessonribeiroTI)|
 | Desenvolvedor e Avaliador |[João Gabriel](https://github.com/jgbrands)|
-| Desenvolvedor e Avaliador |[Matheus Webber](https://github.com/Mathwebb)|
-| Desenvolvedor, Avaliador e Líder |[Pedro Henryque](https://github.com/Pedro-H-Nery)|
+| Desenvolvedor, Avaliador e Líder |[Matheus Webber](https://github.com/Mathwebb)|
+| Desenvolvedor e Avaliador|[Pedro Henryque](https://github.com/Pedro-H-Nery)|
 
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-|Grupo da funcionalidade ex: PB-4-1 | Tela de Cadastro de solicitações | [Nº issue](https://github.com/ES2-UFPI/Seyfert/issues/4) | points| Responsável | <ul><li>[ ] </li></ul>|
+|Cadastro e gerenciamento de horários médicos PB-6-2 | Endpoint de alterar horários disponíveis | [Nº issue](https://github.com/ES2-UFPI/Seyfert/issues/4) | 3 | Responsável | <ul><li>[ ] </li></ul>|
+|Cadastro e gerenciamento de Consultas PB-4-4 | Endpoint para agendamento de consulta | [Nº issue](https://github.com/ES2-UFPI/Seyfert/issues/4) | 5| Responsável | <ul><li>[ ] </li></ul>|
+|Cadastro e gerenciamento de Consultas: PB-4-3 | Endpoint para visualizar histórico de consulta | [Nº issue](https://github.com/ES2-UFPI/Seyfert/issues/4) | 3 | Responsável | <ul><li>[ ] </li></ul>|
+|Cadastro e gerenciamento de horários médicos PB-6-3 | Endpoint para listagem de médicos | [Nº issue](https://github.com/ES2-UFPI/Seyfert/issues/4) | 3| Responsável | <ul><li>[ ] </li></ul>|
+|Cadastro e gerenciamento de Consultas  PB-5-2 | Tela de listagem de propostas em solicitações | [Nº issue](https://github.com/ES2-UFPI/Seyfert/issues/4) | 5| Responsável | <ul><li>[ ] </li></ul>|
+|Cadastro e gerenciamento de Consultas PB-4-1 | Tela de listagem de consultas | [Nº issue](https://github.com/ES2-UFPI/Seyfert/issues/4) | 5 | Responsável | <ul><li>[ ] </li></ul>|
+|Cadastro e gerenciamento de Consultas PB-4-3 | Tela de visualizar históricos de consultas | [Nº issue](https://github.com/ES2-UFPI/Seyfert/issues/4) | 6 | Responsável | <ul><li>[ ] </li></ul>|
+|Cadastro e gerenciamento de horários médicos PB-4-4 | Tela de agendamento de consultas | [Nº issue](https://github.com/ES2-UFPI/Seyfert/issues/4) | 8 | Responsável | <ul><li>[ ] </li></ul>|
+|Cadastro e gerenciamento de horários médicos PB-4-6 | Tela de cancelamento de consulta | [Nº issue](https://github.com/ES2-UFPI/Seyfert/issues/4) | 5 | Responsável | <ul><li>[ ] </li></ul>|
+|Cadastro e gerenciamento de horários médicos PB-6-2 | Tela de Cadastro e alterações de horários disponíveis| [Nº issue](https://github.com/ES2-UFPI/Seyfert/issues/4) | 7 | Responsável | <ul><li>[ ] </li></ul>|
+
 
 ## Avaliação do Desempenho
 | Membro            | Desempenho | Avaliação |
