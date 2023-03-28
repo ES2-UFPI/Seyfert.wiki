@@ -213,17 +213,22 @@
 ## Avaliação do Desempenho
 | Membro            | Desempenho | Avaliação |
 |:--- |:--- |:--- |
-| Járdesson Ribeiro | Sem comentários |  |
-| Matheus Luiz      | Sem comentários |  |
-| Felipe Santiago   | Sem comentários |  |
-| Pedro Henrique    | Sem comentários |  |
-| Gabriel Fernandes | Sem comentários |  |
+| Járdesson Ribeiro| Teve bom desempenho, ajudou o grupo a entender mais a tecnologia e conseguiu fazer o que era necessário | 1.0 |
+| Matheus Luiz| Teve bom desempenho, ajudou o grupo a entender mais a tecnologia e conseguiu fazer o que era necessário | 1.0 |
+| Felipe Santiago | Teve bom desempenho e conseguiu fazer o que era necessário | 1.0 |
+| Pedro Henrique | Teve bom desempenho e conseguiu fazer o que era necessário | 1.0 |
+| Gabriel Fernandes | Teve bom desempenho e conseguiu fazer o que era necessário | 1.0 |
 
 ## Sprint Review
 
 ### Planejado
+- Finalização das telas e endpoints relacionados ao cadastro/gerenciamento de horários médicos
+- Finalização das telas e endpoints relacionados ao agendamento de consultas
+- Refatoração de diversas telas e de parte do backend
+- Criação de testes unitários para obter um controle maior da aplicação
 
 ### Implementado
+
 
 ## Sprint Retrospective
 
