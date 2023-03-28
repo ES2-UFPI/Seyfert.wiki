@@ -222,8 +222,10 @@
 ## Sprint Review
 
 ### Planejado
-- Finalização das telas e endpoints relacionados ao cadastro/gerenciamento de horários médicos
-- Finalização das telas e endpoints relacionados ao agendamento de consultas
+- Finalização das telas e endpoints relacionados a alteração de horários disponíveis
+- Finalização das telas e endpoints relacionados a visualização do histórico de consultas
+- Finalização das telas e endpoints relacionados ao agendamento de consultas com base nos horários disponibilizados pelos médicos
+- Finalização das telas e endpoints relacionados a listagem dos horários disponíveis dos médicos
 - Refatoração de diversas telas e de parte do backend
 - Criação de testes unitários para obter um controle maior da aplicação
 
