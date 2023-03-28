@@ -250,7 +250,7 @@
 | Pedro Henrique | - | - |
 | João Gabriel Fernandes | - | - |
 
-## Refactor
+## Refatoração
 | Membro | Issue | Descrição |
 |:--- |:--- |:--- |
 | Járdesson Ribeiro | [#7](https://github.com/ES2-UFPI/seyfert-frontend/issues/7) | Refatoração das telas, feita durante o desenvolvimento da issue 7 |
