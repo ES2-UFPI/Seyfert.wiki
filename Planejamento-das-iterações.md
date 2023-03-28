@@ -198,16 +198,16 @@
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-|Cadastro e gerenciamento de horários médicos PB-6-2 | Endpoint de alterar horários disponíveis | [44](https://github.com/ES2-UFPI/Seyfert/issues/44) | 3 | Responsável | <ul><li>[ ] </li></ul>|
-|Cadastro e gerenciamento de Consultas PB-4-4 | Endpoint para agendamento de consulta | [36](https://github.com/ES2-UFPI/Seyfert/issues/36) | 5| Responsável | <ul><li>[ ] </li></ul>|
-|Cadastro e gerenciamento de Consultas: PB-4-3 | Endpoint para visualizar histórico de consulta | [34](https://github.com/ES2-UFPI/Seyfert/issues/34) | 3 | Responsável | <ul><li>[ ] </li></ul>|
-|Cadastro e gerenciamento de horários médicos PB-6-3 | Endpoint para listagem de médicos | [55](https://github.com/ES2-UFPI/Seyfert/issues/55) | 3| Responsável | <ul><li>[ ] </li></ul>|
-|Cadastro e gerenciamento de Consultas  PB-5-2 | Tela de listagem de propostas em solicitações | [10](https://github.com/ES2-UFPI/Seyfert-Frontend/issues/10) - [13](https://github.com/ES2-UFPI/Seyfert-Frontend/issues/13) | 5| Responsável | <ul><li>[ ] </li></ul>|
-|Cadastro e gerenciamento de Consultas PB-4-1 | Tela de listagem de consultas | [9](https://github.com/ES2-UFPI/Seyfert-Frontend/issues/9) | 5 | Responsável | <ul><li>[ ] </li></ul>|
-|Cadastro e gerenciamento de Consultas PB-4-3 | Tela de visualizar históricos de consultas | [8](https://github.com/ES2-UFPI/Seyfert-Frontend/issues/8) | 6 | Responsável | <ul><li>[ ] </li></ul>|
-|Cadastro e gerenciamento de horários médicos PB-4-4 | Tela de agendamento de consultas | [7](https://github.com/ES2-UFPI/Seyfert-Frontend/issues/7) | 8 | Responsável | <ul><li>[ ] </li></ul>|
-|Cadastro e gerenciamento de horários médicos PB-4-6 | Tela de cancelamento de consulta | [6](https://github.com/ES2-UFPI/Seyfert-Frontend/issues/6) | 5 | Responsável | <ul><li>[ ] </li></ul>|
-|Cadastro e gerenciamento de horários médicos PB-6-2 | Tela de Cadastro e alterações de horários disponíveis| [4](https://github.com/ES2-UFPI/Seyfert-Frontend/issues/4) | 7 | Responsável | <ul><li>[ ] </li></ul>|
+|Cadastro e gerenciamento de horários médicos PB-6-2 | Endpoint de alterar horários disponíveis | [44](https://github.com/ES2-UFPI/Seyfert/issues/44) | 3 | A definir | <ul><li>[ ] </li></ul>|
+|Cadastro e gerenciamento de Consultas PB-4-4 | Endpoint para agendamento de consulta | [36](https://github.com/ES2-UFPI/Seyfert/issues/36) | 5| Matheus Luís | <ul><li>[X] </li></ul>|
+|Cadastro e gerenciamento de Consultas: PB-4-3 | Endpoint para visualizar histórico de consulta | [34](https://github.com/ES2-UFPI/Seyfert/issues/34) | 3 | João Gabriel | <ul><li>[ ] </li></ul>|
+|Cadastro e gerenciamento de horários médicos PB-6-3 | Endpoint para listagem de médicos | [55](https://github.com/ES2-UFPI/Seyfert/issues/55) | 3| A definir| <ul><li>[ ] </li></ul>|
+|Cadastro e gerenciamento de Consultas  PB-5-2 | Tela de listagem de propostas em solicitações | [10](https://github.com/ES2-UFPI/Seyfert-Frontend/issues/10) - [13](https://github.com/ES2-UFPI/Seyfert-Frontend/issues/13) | 5| Felipe Santiago | <ul><li>[ ] </li></ul>|
+|Cadastro e gerenciamento de Consultas PB-4-1 | Tela de listagem de consultas | [9](https://github.com/ES2-UFPI/Seyfert-Frontend/issues/9) | 5 | Pedro Henrique | <ul><li>[X] </li></ul>|
+|Cadastro e gerenciamento de Consultas PB-4-3 | Tela de visualizar históricos de consultas | [8](https://github.com/ES2-UFPI/Seyfert-Frontend/issues/8) | 6 | Pedro Henrique | <ul><li>[ ] </li></ul>|
+|Cadastro e gerenciamento de horários médicos PB-4-4 | Tela de agendamento de consultas | [7](https://github.com/ES2-UFPI/Seyfert-Frontend/issues/7) | 8 | Járdesson | <ul><li>[ ] </li></ul>|
+|Cadastro e gerenciamento de horários médicos PB-4-6 | Tela de cancelamento de consulta | [6](https://github.com/ES2-UFPI/Seyfert-Frontend/issues/6) | 5 | Felipe Gama | <ul><li>[X] </li></ul>|
+|Cadastro e gerenciamento de horários médicos PB-6-2 | Tela de Cadastro e alterações de horários disponíveis| [4](https://github.com/ES2-UFPI/Seyfert-Frontend/issues/4) | 7 | Pedro Henrique | <ul><li>[ ] </li></ul>|
 
 
 ## Avaliação do Desempenho
