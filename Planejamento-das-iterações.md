@@ -261,3 +261,6 @@
 | Pedro Henrique | - | - |
 | João Gabriel Fernandes | - | - |
 
+## Padrões de Projeto utilizados no projeto
+- Facade: Utilizado na arquitetura do projeto, sendo implementado pelas classes controller, funcionam como uma fachada abstraindo a complexidade dos métodos da lógica de negócio;
+- Builder: Padrão utilizado na construção de objetos complexos dentro da aplicação, permitindo que tais objetos sejam construídos de maneira incremental pelo builder, implementado em cada classe;
