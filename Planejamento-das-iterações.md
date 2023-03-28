@@ -230,6 +230,9 @@
 - Criação de testes unitários para obter um controle maior da aplicação
 
 ### Implementado
+- Foram feitos testes em algumas áreas da aplicação do backend
+- Foi feita a refatoração de diversas partes do frontend, retirando uma parte da dívida técnica
+- Inicio e finalização da tela de login
 
 
 ## Sprint Retrospective
