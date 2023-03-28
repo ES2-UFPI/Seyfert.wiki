@@ -233,6 +233,10 @@
 ## Sprint Retrospective
 
 ### Problemas
+- Dívidas técnicas de sprints passadas dificultaram o desenvolvimento de novos testes e funcionalidades
+- Apesar das tentativas de resolver o problema a falta de organização na resolução das atividades e na comunicação entre os membros ocasionou atrasos de entrega
 
 ### Ações
+- Focar na resolução das dívidas técnicas para evitar atrasos futuros
+- Tentar criar uma organização de tarefas e metas bem definidas no início da próxima sprint
 
