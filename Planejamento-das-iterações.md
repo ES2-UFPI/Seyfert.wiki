@@ -252,7 +252,7 @@
 | Járdesson Ribeiro | - | - |
 | Matheus Luís| [#59](https://github.com/ES2-UFPI/Seyfert/issues/59) | Criação de teste para o cadastro de solicitações |
 | Felipe Santiago | - | - |
-| Pedro Henrique | - | - |
+| Pedro Henrique | [#38](https://github.com/ES2-UFPI/seyfert-frontend/issues/38) | Criação de teste para conferir o funcionamento dos links |
 | João Gabriel Fernandes | - | - |
 
 ## Refatoração
@@ -261,7 +261,7 @@
 | Járdesson Ribeiro | [#7](https://github.com/ES2-UFPI/seyfert-frontend/issues/7) | Refatoração das telas, feita durante o desenvolvimento da issue 7 |
 | Matheus Luís| [#61](https://github.com/ES2-UFPI/Seyfert/issues/61) | Movimentação de atributos comuns as classes paciente e medico para uma classe usuário, durante o desenvolvimento da issue 61 |
 | Felipe Santiago | [#4](https://github.com/ES2-UFPI/seyfert-frontend/issues/4) | Refatoração da tela de horários disponíveis, melhorando a organização do código durante o desenvolvimento da issue 4 |
-| Pedro Henrique | - | - |
+| Pedro Henrique | [#37](https://github.com/ES2-UFPI/seyfert-frontend/issues/37) | Refatoração das classes de estilo do css e da tela inicial |
 | João Gabriel Fernandes | - | - |
 
 ## Padrões de Projeto utilizados no projeto
